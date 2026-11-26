@@ -158,6 +158,7 @@
         "addr:postcode": "60200",
         "addr:street": "Mečová",
         "amenity": "restaurant",
+        "check_date": "2026-11-25",
         "check_date:opening_hours": "2026-03-25",
         "diet:vegan": "yes",
         "diet:vegetarian": "only",
@@ -165,9 +166,10 @@
         "kids_area:indoor": "yes",
         "level": "1",
         "name": "Rebio",
-        "opening_hours": "Mo-Fr 10:30-21:00; Sa 11:00-21:00; Su 11:00-18:00",
+        "opening_hours": "Mo-Tu 10:30-20:00; We-Fr 10:30-21:00; Sa 11:00-21:00; Su 11:00-18:00",
         "smoking": "no",
-        "website": "https://www.rebio.cz/"
+        "website": "https://www.rebio.cz/",
+        "wheelchair": "yes"
       }
     },
     {

@@ -628,6 +628,22 @@
   }
 },
 {
+  "type": "node",
+  "id": 14416923689,
+  "lat": 49.1932157,
+  "lon": 16.6070755,
+  "tags": {
+    "addr:housenumber": "350/5",
+    "addr:street": "Dominikánská",
+    "check_date": "2026-11-25",
+    "level": "0",
+    "name": "Jen zdravě",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 10:00-20:00",
+    "shop": "health_food",
+    "wheelchair": "no"
+  }
+},
+{
   "type": "way",
   "id": 253974427,
   "bounds": {
