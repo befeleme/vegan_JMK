@@ -302,6 +302,7 @@
         "addr:postcode": "61200",
         "addr:street": "Štefánikova",
         "amenity": "restaurant",
+        "check_date:opening_hours": "2026-12-25",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
         "indoor_seating": "yes",

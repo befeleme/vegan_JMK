@@ -51,28 +51,6 @@
     },
     {
       "type": "node",
-      "id": 2408787201,
-      "lat": 49.2232591,
-      "lon": 16.5955806,
-      "tags": {
-        "addr:city": "Brno",
-        "addr:country": "CZ",
-        "addr:housenumber": "2",
-        "addr:postcode": "61200",
-        "addr:street": "Malátova",
-        "addr:streetnumber": "2",
-        "diet:vegetarian": "only",
-        "disused:amenity": "restaurant",
-        "name": "Bio Bistro Spirála",
-        "opening_hours": "Mo-Fr 10:00-15:00",
-        "payment:credit_cards": "no",
-        "payment:debit_cards": "no",
-        "website": "https://www.bio-restaurace.cz/",
-        "wheelchair": "no"
-      }
-    },
-    {
-      "type": "node",
       "id": 2444928077,
       "lat": 48.8544615,
       "lon": 16.0475654,
@@ -115,6 +93,7 @@
         "description": "Zvířecí kavárna\nUmisťovací kočičí kavárna v Brně | první i se stálými kočičkami",
         "diet:vegetarian": "only",
         "indoor_seating": "yes",
+        "min_age": "10",
         "name": "Tři Kočketýři",
         "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-19:00; Su 13:00-19:00",
         "outdoor_seating": "no",
@@ -122,7 +101,9 @@
         "payment:credit_cards": "yes",
         "payment:debit_cards": "yes",
         "phone": "+420 603 986 340",
+        "reservation": "yes",
         "theme": "cat",
+        "toilets": "yes",
         "website": "https://www.instagram.com/tri_kocketyri/",
         "wheelchair": "no"
       }
